@@ -1,0 +1,11 @@
+rootProject.name = 'ecommerce'
+
+include(
+    ':shared',
+    ':user',
+    ':product',
+    ':order',
+    ':payment',
+    ':notification',
+    ':app'
+)
